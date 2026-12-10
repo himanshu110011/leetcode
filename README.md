@@ -896,4 +896,8 @@
 |  |
 | ------- |
 | [0526-beautiful-arrangement](https://github.com/himanshu110011/leetcode/tree/master/0526-beautiful-arrangement) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/himanshu110011/leetcode/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
